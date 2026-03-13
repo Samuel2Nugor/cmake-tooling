@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/chello.dir/link.d CMakeFiles/chello.dir/src/main.c.o -o chello  modules/hello/libhello.a
