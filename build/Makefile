@@ -187,6 +187,19 @@ hello/fast:
 	$(MAKE) $(MAKESILENT) -f modules/hello/CMakeFiles/hello.dir/build.make modules/hello/CMakeFiles/hello.dir/build
 .PHONY : hello/fast
 
+#=============================================================================
+# Target rules for targets named creetings
+
+# Build rule for target.
+creetings: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 creetings
+.PHONY : creetings
+
+# fast build rule for target.
+creetings/fast:
+	$(MAKE) $(MAKESILENT) -f modules/creetings/CMakeFiles/creetings.dir/build.make modules/creetings/CMakeFiles/creetings.dir/build
+.PHONY : creetings/fast
+
 src/main.o: src/main.c.o
 .PHONY : src/main.o
 
@@ -224,6 +237,7 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... chello"
+	@echo "... creetings"
 	@echo "... hello"
 	@echo "... src/main.o"
 	@echo "... src/main.i"

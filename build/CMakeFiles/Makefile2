@@ -65,21 +65,44 @@ CMAKE_BINARY_DIR = /home/dev/ws/c-tooling/build
 # The main recursive "all" target.
 all: CMakeFiles/chello.dir/all
 all: modules/hello/all
+all: modules/creetings/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/chello.dir/codegen
 codegen: modules/hello/codegen
+codegen: modules/creetings/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
 preinstall: modules/hello/preinstall
+preinstall: modules/creetings/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/chello.dir/clean
 clean: modules/hello/clean
+clean: modules/creetings/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory modules/creetings
+
+# Recursive "all" directory target.
+modules/creetings/all: modules/creetings/CMakeFiles/creetings.dir/all
+.PHONY : modules/creetings/all
+
+# Recursive "codegen" directory target.
+modules/creetings/codegen: modules/creetings/CMakeFiles/creetings.dir/codegen
+.PHONY : modules/creetings/codegen
+
+# Recursive "preinstall" directory target.
+modules/creetings/preinstall:
+.PHONY : modules/creetings/preinstall
+
+# Recursive "clean" directory target.
+modules/creetings/clean: modules/creetings/CMakeFiles/creetings.dir/clean
+.PHONY : modules/creetings/clean
 
 #=============================================================================
 # Directory level rules for directory modules/hello
@@ -139,7 +162,7 @@ CMakeFiles/chello.dir/clean:
 modules/hello/CMakeFiles/hello.dir/all:
 	$(MAKE) $(MAKESILENT) -f modules/hello/CMakeFiles/hello.dir/build.make modules/hello/CMakeFiles/hello.dir/depend
 	$(MAKE) $(MAKESILENT) -f modules/hello/CMakeFiles/hello.dir/build.make modules/hello/CMakeFiles/hello.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dev/ws/c-tooling/build/CMakeFiles --progress-num=3,4 "Built target hello"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dev/ws/c-tooling/build/CMakeFiles --progress-num=5,6 "Built target hello"
 .PHONY : modules/hello/CMakeFiles/hello.dir/all
 
 # Build rule for subdir invocation for target.
@@ -156,13 +179,45 @@ hello: modules/hello/CMakeFiles/hello.dir/rule
 # codegen rule for target.
 modules/hello/CMakeFiles/hello.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f modules/hello/CMakeFiles/hello.dir/build.make modules/hello/CMakeFiles/hello.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dev/ws/c-tooling/build/CMakeFiles --progress-num=3,4 "Finished codegen for target hello"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dev/ws/c-tooling/build/CMakeFiles --progress-num=5,6 "Finished codegen for target hello"
 .PHONY : modules/hello/CMakeFiles/hello.dir/codegen
 
 # clean rule for target.
 modules/hello/CMakeFiles/hello.dir/clean:
 	$(MAKE) $(MAKESILENT) -f modules/hello/CMakeFiles/hello.dir/build.make modules/hello/CMakeFiles/hello.dir/clean
 .PHONY : modules/hello/CMakeFiles/hello.dir/clean
+
+#=============================================================================
+# Target rules for target modules/creetings/CMakeFiles/creetings.dir
+
+# All Build rule for target.
+modules/creetings/CMakeFiles/creetings.dir/all:
+	$(MAKE) $(MAKESILENT) -f modules/creetings/CMakeFiles/creetings.dir/build.make modules/creetings/CMakeFiles/creetings.dir/depend
+	$(MAKE) $(MAKESILENT) -f modules/creetings/CMakeFiles/creetings.dir/build.make modules/creetings/CMakeFiles/creetings.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dev/ws/c-tooling/build/CMakeFiles --progress-num=3,4 "Built target creetings"
+.PHONY : modules/creetings/CMakeFiles/creetings.dir/all
+
+# Build rule for subdir invocation for target.
+modules/creetings/CMakeFiles/creetings.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dev/ws/c-tooling/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 modules/creetings/CMakeFiles/creetings.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dev/ws/c-tooling/build/CMakeFiles 0
+.PHONY : modules/creetings/CMakeFiles/creetings.dir/rule
+
+# Convenience name for target.
+creetings: modules/creetings/CMakeFiles/creetings.dir/rule
+.PHONY : creetings
+
+# codegen rule for target.
+modules/creetings/CMakeFiles/creetings.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f modules/creetings/CMakeFiles/creetings.dir/build.make modules/creetings/CMakeFiles/creetings.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dev/ws/c-tooling/build/CMakeFiles --progress-num=3,4 "Finished codegen for target creetings"
+.PHONY : modules/creetings/CMakeFiles/creetings.dir/codegen
+
+# clean rule for target.
+modules/creetings/CMakeFiles/creetings.dir/clean:
+	$(MAKE) $(MAKESILENT) -f modules/creetings/CMakeFiles/creetings.dir/build.make modules/creetings/CMakeFiles/creetings.dir/clean
+.PHONY : modules/creetings/CMakeFiles/creetings.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

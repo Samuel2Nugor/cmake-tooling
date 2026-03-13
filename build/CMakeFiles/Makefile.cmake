@@ -10,6 +10,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/dev/ws/c-tooling/CMakeLists.txt"
   "CMakeFiles/3.31.6/CMakeCCompiler.cmake"
   "CMakeFiles/3.31.6/CMakeSystem.cmake"
+  "/home/dev/ws/c-tooling/modules/creetings/CMakeLists.txt"
   "/home/dev/ws/c-tooling/modules/hello/CMakeLists.txt"
   "/usr/share/cmake-3.31/Modules/CMakeCCompiler.cmake.in"
   "/usr/share/cmake-3.31/Modules/CMakeCCompilerABI.c"
@@ -111,10 +112,12 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "CMakeFiles/3.31.6/CMakeCCompiler.cmake"
   "CMakeFiles/CMakeDirectoryInformation.cmake"
   "modules/hello/CMakeFiles/CMakeDirectoryInformation.cmake"
+  "modules/creetings/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/chello.dir/DependInfo.cmake"
   "modules/hello/CMakeFiles/hello.dir/DependInfo.cmake"
+  "modules/creetings/CMakeFiles/creetings.dir/DependInfo.cmake"
   )

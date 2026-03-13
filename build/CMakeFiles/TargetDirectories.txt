@@ -12,3 +12,10 @@
 /home/dev/ws/c-tooling/build/modules/hello/CMakeFiles/install.dir
 /home/dev/ws/c-tooling/build/modules/hello/CMakeFiles/install/local.dir
 /home/dev/ws/c-tooling/build/modules/hello/CMakeFiles/install/strip.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/creetings.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/edit_cache.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/rebuild_cache.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/list_install_components.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/install.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/install/local.dir
+/home/dev/ws/c-tooling/build/modules/creetings/CMakeFiles/install/strip.dir
