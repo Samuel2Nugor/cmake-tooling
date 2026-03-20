@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/creetings.dir/link.d CMakeFiles/creetings.dir/src/creetings.c.o -o creetings

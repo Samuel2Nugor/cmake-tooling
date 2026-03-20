@@ -1,2 +1,0 @@
-/usr/local/bin/chello
-/usr/local/bin/creetings
