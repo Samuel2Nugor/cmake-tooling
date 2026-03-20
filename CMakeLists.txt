@@ -3,6 +3,10 @@ project(c-tooling LANGUAGES C)
 
 include(GNUInstallDirs)
 
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+include(deps)
+
+
 add_subdirectory(modules/hello)
 add_subdirectory(modules/creetings)
 
